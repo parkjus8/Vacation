@@ -1,24 +1,24 @@
 {
  "shown": {
   "Mar 7-14 (tentative)|Studio 6 Suites Los Angeles, CA - Los Angeles - LAX": {
-   "price": 83,
-   "date": "2026-11-30T1500"
+   "price": 80,
+   "date": "2026-12-01T0051"
   },
   "Mar 7-14 (tentative)|La Quinta Inn & Suites by Wyndham Inglewood": {
    "price": 117,
-   "date": "2026-11-30T1500"
+   "date": "2026-12-01T0051"
   },
   "Mar 7-14 (tentative)|Comfort Inn Cockatoo Near LAX Airport": {
-   "price": 127,
-   "date": "2026-11-30T1500"
+   "price": 132,
+   "date": "2026-12-01T0051"
   },
   "Mar 7-14 (tentative)|Holiday Inn Express & Suites Los Angeles Airport Hawthorne by IHG": {
    "price": 160,
-   "date": "2026-11-30T1500"
+   "date": "2026-12-01T0051"
   },
   "Mar 7-14 (tentative)|Hampton Inn by Hilton Los Angeles Airport LAX": {
-   "price": 178,
-   "date": "2026-11-30T1500"
+   "price": 175,
+   "date": "2026-12-01T0051"
   },
   "Mar 7-14 (tentative)|TownePlace Suites by Marriott Los Angeles LAX/Hawthorne": {
    "price": 180,
@@ -26,15 +26,15 @@
   },
   "Mar 7-14 (tentative)|Renaissance Los Angeles Airport Hotel": {
    "price": 180,
-   "date": "2026-11-30T1500"
+   "date": "2026-12-01T0051"
   },
   "Mar 7-14 (tentative)|King Motel": {
    "price": 86,
    "date": "2026-11-17"
   },
   "Mar 7-14 (tentative)|Best Western Plus Suites Hotel - Los Angeles LAX Airport": {
-   "price": 178,
-   "date": "2026-11-30T1500"
+   "price": 182,
+   "date": "2026-12-01T0051"
   },
   "Mar 7-14 (tentative)|Hyatt Place Los Angeles/LAX/El Segundo": {
    "price": 175,
@@ -53,8 +53,8 @@
    "date": "2026-11-28T1248"
   },
   "Mar 7-14 (tentative)|Hampton Inn Los Angeles Int'l Airport/Hawthorne": {
-   "price": 171,
-   "date": "2026-11-28T1928"
+   "price": 181,
+   "date": "2026-12-01T0051"
   },
   "Mar 7-14 (tentative)|Hyatt Regency Los Angeles International Airport": {
    "price": 164,
@@ -69,7 +69,7 @@
   "Mar 7-14 (tentative)": [
    {
     "name": "Studio 6 Suites Los Angeles, CA - Los Angeles - LAX",
-    "nightly": 83
+    "nightly": 80
    },
    {
     "name": "La Quinta Inn & Suites by Wyndham Inglewood",
@@ -77,7 +77,7 @@
    },
    {
     "name": "Comfort Inn Cockatoo Near LAX Airport",
-    "nightly": 127
+    "nightly": 132
    },
    {
     "name": "Holiday Inn Express & Suites Los Angeles Airport Hawthorne by IHG",
@@ -85,19 +85,19 @@
    },
    {
     "name": "Hampton Inn by Hilton Los Angeles Airport LAX",
-    "nightly": 178
-   },
-   {
-    "name": "Hilton Garden Inn LAX Los Angeles Airport",
-    "nightly": 158
+    "nightly": 175
    },
    {
     "name": "Renaissance Los Angeles Airport Hotel",
     "nightly": 180
    },
    {
+    "name": "Hampton Inn Los Angeles Int'l Airport/Hawthorne",
+    "nightly": 181
+   },
+   {
     "name": "Best Western Plus Suites Hotel - Los Angeles LAX Airport",
-    "nightly": 178
+    "nightly": 182
    }
   ]
  }
