@@ -2,8 +2,8 @@
  {
   "embeds": [
    {
-    "title": "SoFi hotels, Dec 1, 5:22 PM",
-    "description": "**Mar 7-14 (tentative)**: 2027-03-07 to 2027-03-14, 2 guests, showing 8 hotels (best value, cheapest always included).\n\n**Added to the list** (1)\n\u2022 **Hilton Garden Inn LAX Los Angeles Airport**: price fell $178 to $157/night\n\n**Dropped from the list** (1)\n\u2022 **Hampton Inn Los Angeles Int'l Airport/Hawthorne**: still listed at $181/night but outranked by better-value options\n\n**Price drops on hotels you've seen before**\nNone",
+    "title": "SoFi hotels, Dec 2, 4:58 AM",
+    "description": "**Mar 7-14 (tentative)**: 2027-03-07 to 2027-03-14, 2 guests, showing 8 hotels (best value, cheapest always included).\n\n**Added to the list**\nNone\n\n**Dropped from the list**\nNone\n\n**Price drops on hotels you've seen before**\n\u2022 **Holiday Inn Express & Suites Los Angeles Airport Hawthorne by IHG**: $158 \u2192 $152/night (\u22124%), in today's list\n\u2022 **Hampton Inn by Hilton Los Angeles Airport LAX**: $175 \u2192 $170/night (\u22123%), in today's list",
     "color": 683124
    }
   ]
@@ -19,7 +19,7 @@
    {
     "title": "2. La Quinta Inn & Suites by Wyndham Inglewood",
     "color": 683124,
-    "description": "3\u2605 \u00b7 4 (1,485) \u00b7 2.5 km to SoFi \u00b7 breakfast included\n**$119/night \u00b7 $834 total incl. taxes** (7 nights)\nAmenities: Free breakfast, Free Wi-Fi, Free parking, Air conditioning, Fitness center, Restaurant\nCheck-in 3:00\u202fPM",
+    "description": "3\u2605 \u00b7 4 (1,485) \u00b7 2.5 km to SoFi \u00b7 breakfast included\n**$120/night \u00b7 $838 total incl. taxes** (7 nights)\nAmenities: Free breakfast, Free Wi-Fi, Free parking, Air conditioning, Fitness center, Restaurant\nCheck-in 3:00\u202fPM",
     "url": "https://www.wyndhamhotels.com/laquinta/inglewood-california/la-quinta-inglewood?CID=LC:6ysy27krtpcrqev:52805&iata=00093796"
    },
    {
@@ -30,14 +30,14 @@
    },
    {
     "title": "4. Holiday Inn Express & Suites Los Angeles Airport Hawthorne by IHG",
-    "color": 683124,
-    "description": "3\u2605 \u00b7 4 (1,584) \u00b7 2.8 km to SoFi \u00b7 breakfast included\n**$158/night \u00b7 $1,108 total incl. taxes** (7 nights)\nAmenities: Free breakfast, Free Wi-Fi, Parking ($), Outdoor pool, Hot tub, Air conditioning\nCheck-in 3:00\u202fPM",
+    "color": 1800771,
+    "description": "\ud83d\udd3b **PRICE DROP** $158 \u2192 $152 (\u2212$6) since you last saw it\n3\u2605 \u00b7 4 (1,584) \u00b7 2.8 km to SoFi \u00b7 breakfast included\n**$152/night \u00b7 $1,065 total incl. taxes** (7 nights)\nAmenities: Free breakfast, Free Wi-Fi, Parking ($), Outdoor pool, Hot tub, Air conditioning\nCheck-in 3:00\u202fPM",
     "url": "https://www.ihg.com/holidayinnexpress/hotels/us/en/hawthorne/laxhb/hoteldetail?cm_mmc=GoogleMaps-_-EX-_-US-_-LAXHB"
    },
    {
     "title": "5. Hampton Inn by Hilton Los Angeles Airport LAX",
-    "color": 683124,
-    "description": "3\u2605 \u00b7 4.3 (751) \u00b7 3.1 km to SoFi \u00b7 breakfast included\n**$175/night \u00b7 $1,225 total incl. taxes** (7 nights)\nAmenities: Free breakfast, Free Wi-Fi, Parking ($), Air conditioning, Pet-friendly, Fitness center\nCheck-in 3:00\u202fPM",
+    "color": 1800771,
+    "description": "\ud83d\udd3b **PRICE DROP** $175 \u2192 $170 (\u2212$5) since you last saw it\n3\u2605 \u00b7 4.3 (752) \u00b7 3.1 km to SoFi \u00b7 breakfast included\n**$170/night \u00b7 $1,190 total incl. taxes** (7 nights)\nAmenities: Free breakfast, Free Wi-Fi, Parking ($), Air conditioning, Pet-friendly, Fitness center\nCheck-in 3:00\u202fPM",
     "url": "https://www.hilton.com/en/hotels/laxaphx-hampton-los-angeles-airport-lax/?SEO_id=GMB-AMER-HX-LAXAPHX"
    },
    {
@@ -49,7 +49,7 @@
    {
     "title": "7. Renaissance Los Angeles Airport Hotel",
     "color": 683124,
-    "description": "4\u2605 \u00b7 4.1 (4,069) \u00b7 4.3 km to SoFi \u00b7 breakfast included\n**$180/night \u00b7 $1,258 total incl. taxes** (7 nights)\nAmenities: Breakfast ($), Wi-Fi ($), Parking ($), Outdoor pool, Air conditioning, Pet-friendly\nCheck-in 4:00\u202fPM",
+    "description": "4\u2605 \u00b7 4.1 (4,071) \u00b7 4.3 km to SoFi \u00b7 breakfast included\n**$180/night \u00b7 $1,258 total incl. taxes** (7 nights)\nAmenities: Breakfast ($), Wi-Fi ($), Parking ($), Outdoor pool, Air conditioning, Pet-friendly\nCheck-in 4:00\u202fPM",
     "url": "https://www.marriott.com/en-us/hotels/laxrr-renaissance-los-angeles-airport-hotel/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
    },
    {
