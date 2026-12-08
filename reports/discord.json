@@ -2,8 +2,8 @@
  {
   "embeds": [
    {
-    "title": "SoFi hotels, Dec 7, 9:51 AM",
-    "description": "**Mar 7-14 (tentative)**: 2027-03-07 to 2027-03-14, 2 guests, showing 8 hotels (best value, cheapest always included).\n\n**Added to the list**\nNone\n\n**Dropped from the list**\nNone\n\n**Price drops on hotels you've seen before**\n\u2022 **Comfort Inn Cockatoo Near LAX Airport**: $129 \u2192 $122/night (\u22125%), in today's list",
+    "title": "SoFi hotels, Dec 7, 8:06 PM",
+    "description": "**Mar 7-14 (tentative)**: 2027-03-07 to 2027-03-14, 2 guests, showing 8 hotels (best value, cheapest always included).\n\n**Added to the list**\nNone\n\n**Dropped from the list**\nNone\n\n**Price drops on hotels you've seen before**\n\u2022 **King Motel**: $89 \u2192 $73/night (\u221218%), in today's list",
     "color": 683124
    }
   ]
@@ -18,8 +18,8 @@
    },
    {
     "title": "2. Comfort Inn Cockatoo Near LAX Airport",
-    "color": 1800771,
-    "description": "\ud83d\udd3b **PRICE DROP** $129 \u2192 $122 (\u2212$7) since you last saw it\n4\u2605 \u00b7 4 (1,285) \u00b7 2.8 km to SoFi \u00b7 breakfast included\n**$122/night \u00b7 $852 total incl. taxes** (7 nights)\nAmenities: Free breakfast, Free Wi-Fi, Free parking, Outdoor pool, Air conditioning, Fitness center\nCheck-in 3:00\u202fPM",
+    "color": 683124,
+    "description": "4\u2605 \u00b7 4 (1,285) \u00b7 2.8 km to SoFi \u00b7 breakfast included\n**$129/night \u00b7 $905 total incl. taxes** (7 nights)\nAmenities: Free breakfast, Free Wi-Fi, Free parking, Outdoor pool, Air conditioning, Fitness center\nCheck-in 3:00\u202fPM",
     "url": "https://www.choicehotels.com/california/hawthorne/comfort-inn-hotels/caa01?mc=llgoxxpx"
    },
    {
@@ -54,8 +54,8 @@
    },
    {
     "title": "8. King Motel",
-    "color": 683124,
-    "description": "4\u2605 \u00b7 3.6 (77) \u00b7 4.2 km to SoFi \u00b7 no breakfast listed\n**$89/night \u00b7 $626 total incl. taxes** (7 nights)\nAmenities: Free Wi-Fi, Free parking, Kid-friendly\nCheck-in 3:00\u202fPM",
+    "color": 1800771,
+    "description": "\ud83d\udd3b **PRICE DROP** $89 \u2192 $73 (\u2212$16) since you last saw it\n4\u2605 \u00b7 3.6 (77) \u00b7 4.2 km to SoFi \u00b7 no breakfast listed\n**$73/night \u00b7 $510 total incl. taxes** (7 nights)\nAmenities: Free Wi-Fi, Free parking, Kid-friendly\nCheck-in 3:00\u202fPM",
     "url": "http://king-motel-la.poi.place/",
     "footer": {
      "text": "Prices from Google Hotels via SerpApi. Bold = cheapest listing site."

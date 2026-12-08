@@ -2,19 +2,19 @@
  "shown": {
   "Mar 7-14 (tentative)|Studio 6 Suites Los Angeles, CA - Los Angeles - LAX": {
    "price": 110,
-   "date": "2026-12-07T1451"
+   "date": "2026-12-08T0106"
   },
   "Mar 7-14 (tentative)|La Quinta Inn & Suites by Wyndham Inglewood": {
    "price": 143,
-   "date": "2026-12-07T1451"
+   "date": "2026-12-08T0106"
   },
   "Mar 7-14 (tentative)|Comfort Inn Cockatoo Near LAX Airport": {
-   "price": 122,
-   "date": "2026-12-07T1451"
+   "price": 129,
+   "date": "2026-12-08T0106"
   },
   "Mar 7-14 (tentative)|Holiday Inn Express & Suites Los Angeles Airport Hawthorne by IHG": {
    "price": 153,
-   "date": "2026-12-07T1451"
+   "date": "2026-12-08T0106"
   },
   "Mar 7-14 (tentative)|Hampton Inn by Hilton Los Angeles Airport LAX": {
    "price": 177,
@@ -22,15 +22,15 @@
   },
   "Mar 7-14 (tentative)|TownePlace Suites by Marriott Los Angeles LAX/Hawthorne": {
    "price": 160,
-   "date": "2026-12-07T1451"
+   "date": "2026-12-08T0106"
   },
   "Mar 7-14 (tentative)|Renaissance Los Angeles Airport Hotel": {
    "price": 180,
    "date": "2026-12-03T1421"
   },
   "Mar 7-14 (tentative)|King Motel": {
-   "price": 89,
-   "date": "2026-12-07T1451"
+   "price": 73,
+   "date": "2026-12-08T0106"
   },
   "Mar 7-14 (tentative)|Best Western Plus Suites Hotel - Los Angeles LAX Airport": {
    "price": 181,
@@ -42,7 +42,7 @@
   },
   "Mar 7-14 (tentative)|Hilton Garden Inn LAX Los Angeles Airport": {
    "price": 152,
-   "date": "2026-12-07T1451"
+   "date": "2026-12-08T0106"
   },
   "Mar 7-14 (tentative)|Los Angeles Airport Marriott": {
    "price": 192,
@@ -66,7 +66,7 @@
   },
   "Mar 7-14 (tentative)|Courtyard by Marriott Los Angeles LAX/Hawthorne": {
    "price": 167,
-   "date": "2026-12-07T1451"
+   "date": "2026-12-08T0106"
   }
  },
  "last_top": {
@@ -77,7 +77,7 @@
    },
    {
     "name": "Comfort Inn Cockatoo Near LAX Airport",
-    "nightly": 122
+    "nightly": 129
    },
    {
     "name": "La Quinta Inn & Suites by Wyndham Inglewood",
@@ -101,7 +101,7 @@
    },
    {
     "name": "King Motel",
-    "nightly": 89
+    "nightly": 73
    }
   ]
  }
