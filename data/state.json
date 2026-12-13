@@ -2,19 +2,19 @@
  "shown": {
   "Mar 7-14 (tentative)|Studio 6 Suites Los Angeles, CA - Los Angeles - LAX": {
    "price": 101,
-   "date": "2026-12-12T1922"
+   "date": "2026-12-13T0345"
   },
   "Mar 7-14 (tentative)|La Quinta Inn & Suites by Wyndham Inglewood": {
    "price": 152,
-   "date": "2026-12-12T1922"
+   "date": "2026-12-13T0345"
   },
   "Mar 7-14 (tentative)|Comfort Inn Cockatoo Near LAX Airport": {
    "price": 131,
-   "date": "2026-12-12T1922"
+   "date": "2026-12-13T0345"
   },
   "Mar 7-14 (tentative)|Holiday Inn Express & Suites Los Angeles Airport Hawthorne by IHG": {
-   "price": 154,
-   "date": "2026-12-12T1922"
+   "price": 143,
+   "date": "2026-12-13T0345"
   },
   "Mar 7-14 (tentative)|Hampton Inn by Hilton Los Angeles Airport LAX": {
    "price": 177,
@@ -22,15 +22,15 @@
   },
   "Mar 7-14 (tentative)|TownePlace Suites by Marriott Los Angeles LAX/Hawthorne": {
    "price": 157,
-   "date": "2026-12-12T1922"
+   "date": "2026-12-13T0345"
   },
   "Mar 7-14 (tentative)|Renaissance Los Angeles Airport Hotel": {
    "price": 180,
-   "date": "2026-12-12T1922"
+   "date": "2026-12-13T0345"
   },
   "Mar 7-14 (tentative)|King Motel": {
    "price": 73,
-   "date": "2026-12-12T1922"
+   "date": "2026-12-13T0345"
   },
   "Mar 7-14 (tentative)|Best Western Plus Suites Hotel - Los Angeles LAX Airport": {
    "price": 175,
@@ -42,7 +42,7 @@
   },
   "Mar 7-14 (tentative)|Hilton Garden Inn LAX Los Angeles Airport": {
    "price": 170,
-   "date": "2026-12-12T1922"
+   "date": "2026-12-13T0345"
   },
   "Mar 7-14 (tentative)|Los Angeles Airport Marriott": {
    "price": 214,
@@ -84,16 +84,16 @@
     "nightly": 131
    },
    {
+    "name": "Holiday Inn Express & Suites Los Angeles Airport Hawthorne by IHG",
+    "nightly": 143
+   },
+   {
     "name": "TownePlace Suites by Marriott Los Angeles LAX/Hawthorne",
     "nightly": 157
    },
    {
     "name": "La Quinta Inn & Suites by Wyndham Inglewood",
     "nightly": 152
-   },
-   {
-    "name": "Holiday Inn Express & Suites Los Angeles Airport Hawthorne by IHG",
-    "nightly": 154
    },
    {
     "name": "Renaissance Los Angeles Airport Hotel",
