@@ -2,8 +2,8 @@
  {
   "embeds": [
    {
-    "title": "SoFi hotels, Dec 23, 6:15 AM",
-    "description": "**Mar 7-14 (tentative)**: 2027-03-07 to 2027-03-14, 2 guests, showing 8 hotels (best value, cheapest always included).\n\n**Added to the list** (1)\n\u2022 **King Motel**: price fell $89 to $73/night\n\n**Dropped from the list** (1)\n\u2022 **Dream Inn**: still listed at $81/night but outranked by better-value options\n\n**Price drops on hotels you've seen before**\nNone",
+    "title": "SoFi hotels, Dec 23, 1:34 PM",
+    "description": "**Mar 7-14 (tentative)**: 2027-03-07 to 2027-03-14, 2 guests, showing 8 hotels (best value, cheapest always included).\n\n**Added to the list** (1)\n\u2022 **Dream Inn**: moved up the value ranking at $81/night\n\n**Dropped from the list** (1)\n\u2022 **King Motel**: price rose $73 to $89/night, so cheaper options outranked it\n\n**Price drops on hotels you've seen before**\nNone",
     "color": 683124
    }
   ]
@@ -17,16 +17,16 @@
     "url": "https://www.studio6.com/en/home/motels.la.losangeles.7329.html?lid=Local_Milestone&travelAgentNumber=TA001305&corporatePlusNumber=CP792N5W&utm_source=google%20my%20business&utm_medium=organic%20listing&utm_campaign=visit%20website&utm_content=global"
    },
    {
-    "title": "2. Comfort Inn Cockatoo Near LAX Airport",
-    "color": 683124,
-    "description": "4\u2605 \u00b7 4 (1,286) \u00b7 2.8 km to SoFi \u00b7 breakfast included\n**$124/night \u00b7 $866 total incl. taxes** (7 nights)\nAmenities: Free breakfast, Free Wi-Fi, Free parking, Outdoor pool, Air conditioning, Fitness center\nCheck-in 3:00\u202fPM",
-    "url": "https://www.choicehotels.com/california/hawthorne/comfort-inn-hotels/caa01?mc=llgoxxpx"
-   },
-   {
-    "title": "3. TownePlace Suites by Marriott Los Angeles LAX/Hawthorne",
+    "title": "2. TownePlace Suites by Marriott Los Angeles LAX/Hawthorne",
     "color": 683124,
     "description": "3\u2605 \u00b7 4.2 (691) \u00b7 4.2 km to SoFi \u00b7 breakfast included\n**$140/night \u00b7 $979 total incl. taxes** (7 nights)\nAmenities: Free breakfast, Free Wi-Fi, Parking ($), Outdoor pool, Hot tub, Air conditioning\nCheck-in 4:00\u202fPM",
     "url": "https://www.marriott.com/en-us/hotels/laxth-towneplace-suites-los-angeles-lax-hawthorne/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0"
+   },
+   {
+    "title": "3. Comfort Inn Cockatoo Near LAX Airport",
+    "color": 683124,
+    "description": "4\u2605 \u00b7 4 (1,286) \u00b7 2.8 km to SoFi \u00b7 breakfast included\n**$136/night \u00b7 $951 total incl. taxes** (7 nights)\nAmenities: Free breakfast, Free Wi-Fi, Free parking, Outdoor pool, Air conditioning, Fitness center\nCheck-in 3:00\u202fPM",
+    "url": "https://www.choicehotels.com/california/hawthorne/comfort-inn-hotels/caa01?mc=llgoxxpx"
    },
    {
     "title": "4. Courtyard by Marriott Los Angeles LAX/Hawthorne",
@@ -53,10 +53,10 @@
     "url": "https://www.wyndhamhotels.com/laquinta/inglewood-california/la-quinta-inglewood?CID=LC:6ysy27krtpcrqev:52805&iata=00093796"
    },
    {
-    "title": "8. King Motel",
+    "title": "8. Dream Inn",
     "color": 683124,
-    "description": "4\u2605 \u00b7 3.6 (77) \u00b7 4.2 km to SoFi \u00b7 no breakfast listed\n**$73/night \u00b7 $510 total incl. taxes** (7 nights)\nAmenities: Free Wi-Fi, Free parking, Kid-friendly\nCheck-in 3:00\u202fPM",
-    "url": "http://king-motel-la.poi.place/",
+    "description": "3\u2605 \u00b7 3.6 (115) \u00b7 2.7 km to SoFi \u00b7 no breakfast listed\n**$81/night \u00b7 $565 total incl. taxes** (7 nights)\nAmenities: Free Wi-Fi, Free parking, Hot tub, Air conditioning, Accessible\nCheck-in 2:00\u202fPM",
+    "url": "http://www.dreaminnla.com/",
     "footer": {
      "text": "Prices from Google Hotels via SerpApi. Bold = cheapest listing site."
     }
